@@ -1,0 +1,595 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://make.fun/schemas/agent-fun/bars-replay/v1.json",
+  "title": "agent-fun/bars-replay/v1",
+  "description": "makefun bars replay protocol v1: newline-delimited JSON, harness -> bot on stdin (hello, batch..., done), bot -> harness on stdout (one reply per batch, echoing its seq). Harness lines are at most 1048576 bytes, bot lines at most 65536 bytes (UTF-8, the newline not counted). Orders decided on a batch fill at the next bar's open, slipped and moved by constant-product impact against that bar's pool depth (o_depth: USDC raw units per hop of the asset's price path; c_depth is the pool at the close). Client ids starting with _ are reserved for the harness's closes. Prices, quantities and quote amounts are integer decimal strings at their scales; times are ms integers.",
+  "$defs": {
+    "harness_message": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "hello"
+            },
+            "protocol": {
+              "type": "string",
+              "const": "agent-fun/bars-replay/v1"
+            },
+            "seed": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]{0,19})$"
+            },
+            "symbols": {
+              "minItems": 1,
+              "maxItems": 64,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "symbol": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9]{1,20}$"
+                  },
+                  "mint": {
+                    "type": "string",
+                    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$"
+                  },
+                  "price_scale": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 12
+                  },
+                  "qty_scale": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 12
+                  }
+                },
+                "required": [
+                  "symbol",
+                  "mint",
+                  "price_scale",
+                  "qty_scale"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "capital": {
+              "type": "object",
+              "properties": {
+                "quote": {
+                  "type": "string",
+                  "const": "USDC"
+                },
+                "quote_scale": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 12
+                },
+                "quote_units": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,19})$"
+                }
+              },
+              "required": [
+                "quote",
+                "quote_scale",
+                "quote_units"
+              ],
+              "additionalProperties": false
+            },
+            "bar_interval": {
+              "type": "string",
+              "enum": [
+                "1h",
+                "1d",
+                "1m"
+              ]
+            },
+            "first_close_ms": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "caps": {
+              "type": "object",
+              "properties": {
+                "max_open_positions": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 9007199254740991
+                },
+                "max_orders_per_bar": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 9007199254740991
+                },
+                "max_weight_bps": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 10000
+                },
+                "shorts": {
+                  "type": "boolean",
+                  "const": false
+                },
+                "leverage": {
+                  "type": "boolean",
+                  "const": false
+                }
+              },
+              "required": [
+                "max_open_positions",
+                "max_orders_per_bar",
+                "max_weight_bps",
+                "shorts",
+                "leverage"
+              ],
+              "additionalProperties": false
+            },
+            "fees": {
+              "type": "object",
+              "properties": {
+                "fee_bps": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "slippage_bps": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9999
+                },
+                "min_notional_quote_units": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,19})$"
+                }
+              },
+              "required": [
+                "fee_bps",
+                "slippage_bps",
+                "min_notional_quote_units"
+              ],
+              "additionalProperties": false
+            },
+            "latency_bars": {
+              "type": "number",
+              "const": 1
+            },
+            "warmup_bars": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "type",
+            "protocol",
+            "seed",
+            "symbols",
+            "capital",
+            "bar_interval",
+            "first_close_ms",
+            "caps",
+            "fees",
+            "latency_bars"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "batch"
+            },
+            "seq": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "t": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "bars": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "symbol": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9]{1,20}$"
+                  },
+                  "t": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "o": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "h": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "l": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "c": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "v": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]{0,19})$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "o_depth": {
+                    "minItems": 1,
+                    "maxItems": 2,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^(0|[1-9][0-9]{0,19})$"
+                    }
+                  },
+                  "c_depth": {
+                    "minItems": 1,
+                    "maxItems": 2,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^(0|[1-9][0-9]{0,19})$"
+                    }
+                  }
+                },
+                "required": [
+                  "symbol",
+                  "t",
+                  "o",
+                  "h",
+                  "l",
+                  "c",
+                  "v",
+                  "o_depth",
+                  "c_depth"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "fills": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "client_id": {
+                    "type": "string",
+                    "maxLength": 64,
+                    "pattern": "^(?:[A-Za-z0-9-][A-Za-z0-9_-]{0,63}|_flatten_(?:0|[1-9][0-9]*))$"
+                  },
+                  "symbol": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9]{1,20}$"
+                  },
+                  "side": {
+                    "type": "string",
+                    "enum": [
+                      "buy",
+                      "sell"
+                    ]
+                  },
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "filled",
+                      "rejected"
+                    ]
+                  },
+                  "reason": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "enum": [
+                          "max_open_positions",
+                          "max_orders_per_bar",
+                          "max_weight",
+                          "insufficient_cash",
+                          "insufficient_position",
+                          "not_in_universe",
+                          "no_bar",
+                          "zero_amount",
+                          "duplicate_client_id",
+                          "below_min_notional",
+                          "max_slippage",
+                          "after_end",
+                          "warmup"
+                        ]
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "decided_bar": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "fill_bar": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "price": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "qty": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "notional_quote_units": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "fee_quote_units": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  }
+                },
+                "required": [
+                  "client_id",
+                  "symbol",
+                  "side",
+                  "status",
+                  "reason",
+                  "decided_bar",
+                  "fill_bar",
+                  "price",
+                  "qty",
+                  "notional_quote_units",
+                  "fee_quote_units"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "account": {
+              "type": "object",
+              "properties": {
+                "cash_quote_units": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,19})$"
+                },
+                "positions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "symbol": {
+                        "type": "string",
+                        "pattern": "^[A-Z0-9]{1,20}$"
+                      },
+                      "qty": {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]{0,19})$"
+                      },
+                      "cost_quote_units": {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]{0,19})$"
+                      }
+                    },
+                    "required": [
+                      "symbol",
+                      "qty",
+                      "cost_quote_units"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "equity_quote_units": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,19})$"
+                }
+              },
+              "required": [
+                "cash_quote_units",
+                "positions",
+                "equity_quote_units"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "type",
+            "seq",
+            "t",
+            "bars",
+            "fills",
+            "account"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "done"
+            },
+            "seq": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "reason": {
+              "type": "string",
+              "enum": [
+                "end_of_data",
+                "aborted"
+              ]
+            },
+            "account": {
+              "type": "object",
+              "properties": {
+                "cash_quote_units": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,19})$"
+                },
+                "positions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "symbol": {
+                        "type": "string",
+                        "pattern": "^[A-Z0-9]{1,20}$"
+                      },
+                      "qty": {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]{0,19})$"
+                      },
+                      "cost_quote_units": {
+                        "type": "string",
+                        "pattern": "^(0|[1-9][0-9]{0,19})$"
+                      }
+                    },
+                    "required": [
+                      "symbol",
+                      "qty",
+                      "cost_quote_units"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "equity_quote_units": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,19})$"
+                }
+              },
+              "required": [
+                "cash_quote_units",
+                "positions",
+                "equity_quote_units"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "type",
+            "seq",
+            "reason",
+            "account"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "bot_message": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "const": "reply"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "orders": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "side": {
+                    "type": "string",
+                    "const": "buy"
+                  },
+                  "client_id": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9-][A-Za-z0-9_-]{0,63}$"
+                  },
+                  "symbol": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9]{1,20}$"
+                  },
+                  "notional_quote_units": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "max_slippage_bps": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 10000
+                  }
+                },
+                "required": [
+                  "side",
+                  "client_id",
+                  "symbol",
+                  "notional_quote_units",
+                  "max_slippage_bps"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "side": {
+                    "type": "string",
+                    "const": "sell"
+                  },
+                  "client_id": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9-][A-Za-z0-9_-]{0,63}$"
+                  },
+                  "symbol": {
+                    "type": "string",
+                    "pattern": "^[A-Z0-9]{1,20}$"
+                  },
+                  "qty": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9][0-9]{0,19})$"
+                  },
+                  "max_slippage_bps": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 10000
+                  }
+                },
+                "required": [
+                  "side",
+                  "client_id",
+                  "symbol",
+                  "qty",
+                  "max_slippage_bps"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "type",
+        "seq",
+        "orders"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

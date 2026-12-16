@@ -1,0 +1,228 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-kestrel-forge-free-solana-hourly-cf30086b",
+  "phase": "dev",
+  "bundle_sha256": "45794ddac35e6bc5cc52821b3d9997ce313d1ed974c77978af16490b681dde12",
+  "dataset_sha256": "22c6d785ff35d12f87980f9fa3b73d577fe00598ab0a9bd006f07476233f3262",
+  "harness_version": "harness@4644c7dd86092def7d73abb0f3c788167d0087f0fc8d16304448892ffe39400e node v26.13.1",
+  "scorer_version": "scorer@c5f19834681051753cda35775281c69c56bbb6645f87dd723d4fd119f91397e7",
+  "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+  "protocol": "agent-fun/bars-replay/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "82ed988fd22a3342c9ff9b9b23617a075aedd469511c5882acf6150115e26cbc",
+      "size": 67823
+    },
+    {
+      "path": "baselines/adx-momentum/main.ts",
+      "sha256": "fb16f9da49c7db209bd4d6eee6c3c283105e092a043a393edfbcb5576aa68c1e",
+      "size": 9580
+    },
+    {
+      "path": "baselines/adx-momentum/vendor/makefun-bars.ts",
+      "sha256": "9677370b0ab7e759c486a929afc95a11fb0fb32c7ec37053d3ebabd426aec5c8",
+      "size": 20543
+    },
+    {
+      "path": "baselines/buy-and-hold/main.ts",
+      "sha256": "ecad5e0daaf943488580fe2a4fac16bb1c087ac703b9f75a6eebc5b5be555eac",
+      "size": 2407
+    },
+    {
+      "path": "baselines/buy-and-hold/vendor/makefun-bars.ts",
+      "sha256": "9677370b0ab7e759c486a929afc95a11fb0fb32c7ec37053d3ebabd426aec5c8",
+      "size": 20543
+    },
+    {
+      "path": "baselines/ema-cross/main.ts",
+      "sha256": "b21f3b01486dd3e6cc15626a7c03bbbc5f9ecace25fd9a3e0c4df1c8791b3e57",
+      "size": 6892
+    },
+    {
+      "path": "baselines/ema-cross/vendor/makefun-bars.ts",
+      "sha256": "9677370b0ab7e759c486a929afc95a11fb0fb32c7ec37053d3ebabd426aec5c8",
+      "size": 20543
+    },
+    {
+      "path": "baselines/hold-cash/main.ts",
+      "sha256": "95531dc9eae55d6f0333981e255b4553d7eee7d2cd5013410db7bd917de1e9ed",
+      "size": 826
+    },
+    {
+      "path": "baselines/hold-cash/vendor/makefun-bars.ts",
+      "sha256": "9677370b0ab7e759c486a929afc95a11fb0fb32c7ec37053d3ebabd426aec5c8",
+      "size": 20543
+    },
+    {
+      "path": "baselines/macd-cci/main.ts",
+      "sha256": "90aa430acbd3062f086dfa582cff9df9ee3dbea74876319905962e1cdc6470b6",
+      "size": 9990
+    },
+    {
+      "path": "baselines/macd-cci/vendor/makefun-bars.ts",
+      "sha256": "9677370b0ab7e759c486a929afc95a11fb0fb32c7ec37053d3ebabd426aec5c8",
+      "size": 20543
+    },
+    {
+      "path": "baselines/momentum/main.ts",
+      "sha256": "6f4e1e73b325ac65b6362b509425a1332598ae0a287bb5ffc37b5b894d89269a",
+      "size": 5466
+    },
+    {
+      "path": "baselines/momentum/vendor/makefun-bars.ts",
+      "sha256": "9677370b0ab7e759c486a929afc95a11fb0fb32c7ec37053d3ebabd426aec5c8",
+      "size": 20543
+    },
+    {
+      "path": "baselines/rsi-bollinger/main.ts",
+      "sha256": "026681b3481329e0c65947cd4fc7bf09a1767d8f86edbe0d88f8842c4e2b35e9",
+      "size": 6992
+    },
+    {
+      "path": "baselines/rsi-bollinger/vendor/makefun-bars.ts",
+      "sha256": "9677370b0ab7e759c486a929afc95a11fb0fb32c7ec37053d3ebabd426aec5c8",
+      "size": 20543
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "f28c5ddcc522b80433ae5b57ed83e0e0ddc9ce2707cc7d1d66c66706392bd665",
+      "size": 19114242
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "21666d2030bdbfbaa198eaf9621d44420064566ea2c9a9b18e3882d5bbae96e6",
+      "size": 11261
+    },
+    {
+      "path": "dataset/bars/FARTCOIN.ndjson.gz",
+      "sha256": "012880c158c78593cf082e28bd1a97d8961eaba7645ce048a3c0e6f6fa9d67dc",
+      "size": 9503
+    },
+    {
+      "path": "dataset/bars/JITOSOL.ndjson.gz",
+      "sha256": "06933b5cf24e8d26a26f290f2277d0d70ce7601ce4cef2657e773bb3ae178588",
+      "size": 9389
+    },
+    {
+      "path": "dataset/bars/POPCAT.ndjson.gz",
+      "sha256": "57917bd532a1544ddb2464036ea646145389441a84f43ce95f6d1f992c1b7d41",
+      "size": 9586
+    },
+    {
+      "path": "dataset/bars/RAY.ndjson.gz",
+      "sha256": "548954ad0c7cda57aa36bda66cbc2de7c723035d71dbc94c806c129a38f89d84",
+      "size": 7038
+    },
+    {
+      "path": "dataset/bars/SOL.ndjson.gz",
+      "sha256": "fa284426f8d418597ecd48b6473f25d03a583ca2485b17d8ec0c475e338fbf4b",
+      "size": 7249
+    },
+    {
+      "path": "dataset/bars/WETH.ndjson.gz",
+      "sha256": "2c5245eecbcc568190bcae12fcc37c2962fcabdb97359fc573618f6315822c2d",
+      "size": 9436
+    },
+    {
+      "path": "dataset/bars/WIF.ndjson.gz",
+      "sha256": "da3eabfd63458b71b0530a7a2c1cd64ab9d1f8398eb6d1d377166b30ab1c786d",
+      "size": 9484
+    },
+    {
+      "path": "dataset/cut.json",
+      "sha256": "d18e0fd080a43d8de706b8ce3206c81adf8f474218133866c9070f6a7525f3b8",
+      "size": 603
+    },
+    {
+      "path": "dataset/manifest.json",
+      "sha256": "1e5760025b58c23ced128bc0339a800bc832dcb8dbf8f592f591cbc57e0a2f88",
+      "size": 8324
+    },
+    {
+      "path": "dataset/pools.json",
+      "sha256": "a249d1a276313c3bc71fe407efe9bbf4ad7e6e52ef48bad640fcde92161eda62",
+      "size": 12894
+    },
+    {
+      "path": "dataset/samples/FARTCOIN.ndjson.gz",
+      "sha256": "e6b22ec842e420ffdab087350d5cd552df899580c453e07cd3cf3c0f98d75a85",
+      "size": 5063920
+    },
+    {
+      "path": "dataset/samples/JITOSOL.ndjson.gz",
+      "sha256": "164d6db000c2791ecdec9a21dbb2732b62685671a38feaa446c7b20360ad14be",
+      "size": 5141517
+    },
+    {
+      "path": "dataset/samples/POPCAT.ndjson.gz",
+      "sha256": "c6c01fa45c610dbfd2ba9b630727af6a916d18f914f3d29dc542e7323507b4b1",
+      "size": 5046455
+    },
+    {
+      "path": "dataset/samples/RAY.ndjson.gz",
+      "sha256": "b81377c50e65ee12c6956787651611fd5fcde1f7de6121ea6e7be70b856aeb36",
+      "size": 1134025
+    },
+    {
+      "path": "dataset/samples/SOL.ndjson.gz",
+      "sha256": "c2d885ac6cd99e1614550fe35921772562adc460a55d9c83a678f4009056d556",
+      "size": 4639895
+    },
+    {
+      "path": "dataset/samples/WETH.ndjson.gz",
+      "sha256": "dd449b376faf30b8d1bc368ecc522df37f868afbab92d2863e18a2b35ee8bddd",
+      "size": 5500349
+    },
+    {
+      "path": "dataset/samples/WIF.ndjson.gz",
+      "sha256": "d21985c828b685d97ef49778cac3f0714a16450548b1c783c8676cf4d9613968",
+      "size": 5101359
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "d2812cd4552ab9c010f3a23847584b83a1e6f8eaf699bdde9f1071296517cf23",
+      "size": 22779
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "42c97da409a5c58ac8fcf471bba7815a5bfa9344ae76be580ccd9f14cfefc323",
+      "size": 22779
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "59649861dad4f3507123e30a2ed33031811da3b1ad87b1e1ecd19b91954b73ca",
+      "size": 3526242
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "58ac583581399f6908e6d593e8accd6a78cf9d23e01da8ad2575effcd8484f8c",
+      "size": 85
+    },
+    {
+      "path": "protocol.schema.json",
+      "sha256": "a2724e4c6509338397e4c198e466af3393bbceb7aaba3a39fd55eeecb9dbc0c1",
+      "size": 18619
+    },
+    {
+      "path": "sdk/makefun-bars.ts",
+      "sha256": "9677370b0ab7e759c486a929afc95a11fb0fb32c7ec37053d3ebabd426aec5c8",
+      "size": 20543
+    },
+    {
+      "path": "sdk/makefun_bars.py",
+      "sha256": "80452b00d2eb1e9c959e73d41cda6ca726cdbe7bfa4065d48278c22eccd276ff",
+      "size": 17714
+    },
+    {
+      "path": "sdk/test_makefun_bars.py",
+      "sha256": "2828e55532ffcc2e6e63b75ce97cadbf4121a74515908cfc419e1f1681fb8de8",
+      "size": 13275
+    }
+  ]
+}

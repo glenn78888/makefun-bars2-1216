@@ -1,0 +1,233 @@
+{
+  "schema": "agent-fun/bars-dataset/v2",
+  "id": "solana-bars-1h-01-dev",
+  "status": "accepted",
+  "created_at": "2026-11-04T21:40:51.669Z",
+  "source": {
+    "vendor": "solana-dex-pools",
+    "quote": {
+      "symbol": "USDC",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "decimals": 6
+    },
+    "interval": "1h",
+    "sample_every_ms": 10000,
+    "pools_sha256": "a249d1a276313c3bc71fe407efe9bbf4ad7e6e52ef48bad640fcde92161eda62",
+    "samples": [
+      {
+        "path": "samples/FARTCOIN.ndjson.gz",
+        "sha256": "e6b22ec842e420ffdab087350d5cd552df899580c453e07cd3cf3c0f98d75a85",
+        "bytes": 5063920,
+        "ndjson_sha256": "1462c13ec81a10fe6e691aca686debee74f3a398cc0af58d00268956580298e4",
+        "samples": 47701
+      },
+      {
+        "path": "samples/JITOSOL.ndjson.gz",
+        "sha256": "164d6db000c2791ecdec9a21dbb2732b62685671a38feaa446c7b20360ad14be",
+        "bytes": 5141517,
+        "ndjson_sha256": "080f50f0a856f8f00b9b2d28cfaaf10a0a61c8709bd627b9e49ef779cb1ebfca",
+        "samples": 47701
+      },
+      {
+        "path": "samples/POPCAT.ndjson.gz",
+        "sha256": "c6c01fa45c610dbfd2ba9b630727af6a916d18f914f3d29dc542e7323507b4b1",
+        "bytes": 5046455,
+        "ndjson_sha256": "dfc1d033e311bff4b25f6f4bad1c1cded313e914e948e09bd1dff3c50136c966",
+        "samples": 47701
+      },
+      {
+        "path": "samples/RAY.ndjson.gz",
+        "sha256": "b81377c50e65ee12c6956787651611fd5fcde1f7de6121ea6e7be70b856aeb36",
+        "bytes": 1134025,
+        "ndjson_sha256": "64b6716bb8f7aa69094d9bcd494007eaeff83dcf37e7567976e25ebe731ea211",
+        "samples": 47701
+      },
+      {
+        "path": "samples/SOL.ndjson.gz",
+        "sha256": "c2d885ac6cd99e1614550fe35921772562adc460a55d9c83a678f4009056d556",
+        "bytes": 4639895,
+        "ndjson_sha256": "63c078d5f59183b8cccae8137d76da9e8aa198c76c093f8b50b923d9b07e0db8",
+        "samples": 47701
+      },
+      {
+        "path": "samples/WETH.ndjson.gz",
+        "sha256": "dd449b376faf30b8d1bc368ecc522df37f868afbab92d2863e18a2b35ee8bddd",
+        "bytes": 5500349,
+        "ndjson_sha256": "839013d40a3fcc22c6080e78eff87ee50b37ea984c674f5bf5cee525c89526ab",
+        "samples": 47701
+      },
+      {
+        "path": "samples/WIF.ndjson.gz",
+        "sha256": "d21985c828b685d97ef49778cac3f0714a16450548b1c783c8676cf4d9613968",
+        "bytes": 5101359,
+        "ndjson_sha256": "b13f4fa496b16f70f8134a7f7a32ab4d74b1f18f5b06df7bcc8ee9c805ee5737",
+        "samples": 47701
+      }
+    ]
+  },
+  "window": {
+    "start_ms": 1793232000000,
+    "end_ms": 1793721600000,
+    "bars": 136
+  },
+  "symbols": [
+    {
+      "symbol": "FARTCOIN",
+      "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "decimals": 6,
+      "venue": "raydium-amm-v4",
+      "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+      "price_scale": 10,
+      "qty_scale": 6,
+      "file": "bars/FARTCOIN.ndjson.gz",
+      "sha256": "012880c158c78593cf082e28bd1a97d8961eaba7645ce048a3c0e6f6fa9d67dc",
+      "bytes": 9503,
+      "ndjson_sha256": "1bb8935df428b836b57009ce01298c55f0f3b19a0aec4a53d798cfc65a4096fe",
+      "bars": 136,
+      "gaps": 0
+    },
+    {
+      "symbol": "JITOSOL",
+      "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "decimals": 9,
+      "venue": "orca-whirlpool",
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "price_scale": 7,
+      "qty_scale": 9,
+      "file": "bars/JITOSOL.ndjson.gz",
+      "sha256": "06933b5cf24e8d26a26f290f2277d0d70ce7601ce4cef2657e773bb3ae178588",
+      "bytes": 9389,
+      "ndjson_sha256": "20ef232bbc2adf8be86627a4dbaf40b5f7e23c9a93086882cf45eee96781d8c2",
+      "bars": 136,
+      "gaps": 0
+    },
+    {
+      "symbol": "POPCAT",
+      "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "decimals": 9,
+      "venue": "raydium-amm-v4",
+      "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
+      "price_scale": 11,
+      "qty_scale": 9,
+      "file": "bars/POPCAT.ndjson.gz",
+      "sha256": "57917bd532a1544ddb2464036ea646145389441a84f43ce95f6d1f992c1b7d41",
+      "bytes": 9586,
+      "ndjson_sha256": "1bc36a25fd406b623def9a2d11a2d3aef5a04f303fe3ad858b4f8d5e0983fd44",
+      "bars": 136,
+      "gaps": 0
+    },
+    {
+      "symbol": "RAY",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "decimals": 6,
+      "venue": "raydium-amm-v4",
+      "pool": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+      "price_scale": 9,
+      "qty_scale": 6,
+      "file": "bars/RAY.ndjson.gz",
+      "sha256": "548954ad0c7cda57aa36bda66cbc2de7c723035d71dbc94c806c129a38f89d84",
+      "bytes": 7038,
+      "ndjson_sha256": "e77ec83cf263daa3b9236a48af1c6558dc40f7c5b7dfd98634a072c0958e4cb0",
+      "bars": 136,
+      "gaps": 0
+    },
+    {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9,
+      "venue": "raydium-amm-v4",
+      "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "price_scale": 7,
+      "qty_scale": 9,
+      "file": "bars/SOL.ndjson.gz",
+      "sha256": "fa284426f8d418597ecd48b6473f25d03a583ca2485b17d8ec0c475e338fbf4b",
+      "bytes": 7249,
+      "ndjson_sha256": "069b0ee4a568f8609be1fa2cf831f63fe458886c93b7faf5326cdcfd92b69fa9",
+      "bars": 136,
+      "gaps": 0
+    },
+    {
+      "symbol": "WETH",
+      "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "decimals": 8,
+      "venue": "orca-whirlpool",
+      "pool": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "price_scale": 6,
+      "qty_scale": 8,
+      "file": "bars/WETH.ndjson.gz",
+      "sha256": "2c5245eecbcc568190bcae12fcc37c2962fcabdb97359fc573618f6315822c2d",
+      "bytes": 9436,
+      "ndjson_sha256": "33fe6eab794c623fdf8d82311ed74160ea64a6aa69fe7695d363bb763151c497",
+      "bars": 136,
+      "gaps": 0
+    },
+    {
+      "symbol": "WIF",
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "decimals": 6,
+      "venue": "raydium-amm-v4",
+      "pool": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+      "price_scale": 10,
+      "qty_scale": 6,
+      "file": "bars/WIF.ndjson.gz",
+      "sha256": "da3eabfd63458b71b0530a7a2c1cd64ab9d1f8398eb6d1d377166b30ab1c786d",
+      "bytes": 9484,
+      "ndjson_sha256": "84d0120b895981adcb27aa2f6ac690c8c1d50ba4a4661d5de5ae92d09474a8db",
+      "bars": 136,
+      "gaps": 0
+    }
+  ],
+  "files": [
+    {
+      "path": "bars/FARTCOIN.ndjson.gz",
+      "sha256": "012880c158c78593cf082e28bd1a97d8961eaba7645ce048a3c0e6f6fa9d67dc",
+      "bytes": 9503,
+      "ndjson_sha256": "1bb8935df428b836b57009ce01298c55f0f3b19a0aec4a53d798cfc65a4096fe",
+      "bars": 136
+    },
+    {
+      "path": "bars/JITOSOL.ndjson.gz",
+      "sha256": "06933b5cf24e8d26a26f290f2277d0d70ce7601ce4cef2657e773bb3ae178588",
+      "bytes": 9389,
+      "ndjson_sha256": "20ef232bbc2adf8be86627a4dbaf40b5f7e23c9a93086882cf45eee96781d8c2",
+      "bars": 136
+    },
+    {
+      "path": "bars/POPCAT.ndjson.gz",
+      "sha256": "57917bd532a1544ddb2464036ea646145389441a84f43ce95f6d1f992c1b7d41",
+      "bytes": 9586,
+      "ndjson_sha256": "1bc36a25fd406b623def9a2d11a2d3aef5a04f303fe3ad858b4f8d5e0983fd44",
+      "bars": 136
+    },
+    {
+      "path": "bars/RAY.ndjson.gz",
+      "sha256": "548954ad0c7cda57aa36bda66cbc2de7c723035d71dbc94c806c129a38f89d84",
+      "bytes": 7038,
+      "ndjson_sha256": "e77ec83cf263daa3b9236a48af1c6558dc40f7c5b7dfd98634a072c0958e4cb0",
+      "bars": 136
+    },
+    {
+      "path": "bars/SOL.ndjson.gz",
+      "sha256": "fa284426f8d418597ecd48b6473f25d03a583ca2485b17d8ec0c475e338fbf4b",
+      "bytes": 7249,
+      "ndjson_sha256": "069b0ee4a568f8609be1fa2cf831f63fe458886c93b7faf5326cdcfd92b69fa9",
+      "bars": 136
+    },
+    {
+      "path": "bars/WETH.ndjson.gz",
+      "sha256": "2c5245eecbcc568190bcae12fcc37c2962fcabdb97359fc573618f6315822c2d",
+      "bytes": 9436,
+      "ndjson_sha256": "33fe6eab794c623fdf8d82311ed74160ea64a6aa69fe7695d363bb763151c497",
+      "bars": 136
+    },
+    {
+      "path": "bars/WIF.ndjson.gz",
+      "sha256": "da3eabfd63458b71b0530a7a2c1cd64ab9d1f8398eb6d1d377166b30ab1c786d",
+      "bytes": 9484,
+      "ndjson_sha256": "84d0120b895981adcb27aa2f6ac690c8c1d50ba4a4661d5de5ae92d09474a8db",
+      "bars": 136
+    }
+  ],
+  "dataset_sha256": "aa04a49f6fb252cf01dd489fc0230a7702996e008dfed25fadb1d98d023203b6",
+  "fatal": null
+}

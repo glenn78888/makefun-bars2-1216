@@ -1,0 +1,258 @@
+{
+  "schema": "agent-fun/bars-pools/v2",
+  "created_at": "2026-10-28T23:58:57.845Z",
+  "slot": 462670570,
+  "min_depth_usdc": "1000000.000000",
+  "pools": [
+    {
+      "asset": "FARTCOIN",
+      "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "decimals": 6,
+      "quote": "SOL",
+      "venue": "raydium-amm-v4",
+      "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+      "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+      "mint_a": "So11111111111111111111111111111111111111112",
+      "mint_b": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "vault_a": "F6iWqisguZYprVwp916BgGR7d5ahP6Ev5E213k8y3MEb",
+      "vault_b": "7bxbfwXi1CY7zWUXW35PBMZjhPD27SarVuHaehMzR2Fn",
+      "tick_spacing": null,
+      "sol_usdc": {
+        "venue": "raydium-amm-v4",
+        "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+        "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "vault_a": "DQyrAcCrDXQ7NeoqGgDCZwBvWDcYmFCjSb9JtteuvPpz",
+        "vault_b": "HLmqeL62xR1QoZ1HKKbXRrdN1p3phKpxRMb2VVopvBBz",
+        "tick_spacing": null,
+        "depth_usdc_at_freeze": "9577954.119428"
+      },
+      "price_scale": 10,
+      "price_at_freeze": "1333141531",
+      "depth_usdc_at_freeze": "3570517.223761",
+      "depth_sol_at_freeze": "34926.327594940"
+    },
+    {
+      "asset": "JITOSOL",
+      "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "decimals": 9,
+      "quote": "SOL",
+      "venue": "orca-whirlpool",
+      "program_id": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "pool": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "mint_a": "So11111111111111111111111111111111111111112",
+      "mint_b": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "vault_a": "F7tcS67EfP4bBJhWLxCk6ZmPVcsmPnJvPLQcDw5eeR67",
+      "vault_b": "8tfJVFdcogGMmvW1RA1kDZey2BjwdCznF3MD4Pcxi9xn",
+      "tick_spacing": 1,
+      "sol_usdc": {
+        "venue": "raydium-amm-v4",
+        "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+        "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "vault_a": "DQyrAcCrDXQ7NeoqGgDCZwBvWDcYmFCjSb9JtteuvPpz",
+        "vault_b": "HLmqeL62xR1QoZ1HKKbXRrdN1p3phKpxRMb2VVopvBBz",
+        "tick_spacing": null,
+        "depth_usdc_at_freeze": "9577954.119428"
+      },
+      "price_scale": 7,
+      "price_at_freeze": "1336399349",
+      "depth_usdc_at_freeze": "1987835.692579",
+      "depth_sol_at_freeze": "19444.746027807"
+    },
+    {
+      "asset": "POPCAT",
+      "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "decimals": 9,
+      "quote": "SOL",
+      "venue": "raydium-amm-v4",
+      "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+      "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
+      "mint_a": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "mint_b": "So11111111111111111111111111111111111111112",
+      "vault_a": "4Vc6N76UBu26c3jJDKBAbvSD7zPLuQWStBk7QgVEoeoS",
+      "vault_b": "n6CwMY77wdEftf2VF6uPvbusYoraYUci3nYBPqH1DJ5",
+      "tick_spacing": null,
+      "sol_usdc": {
+        "venue": "raydium-amm-v4",
+        "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+        "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "vault_a": "DQyrAcCrDXQ7NeoqGgDCZwBvWDcYmFCjSb9JtteuvPpz",
+        "vault_b": "HLmqeL62xR1QoZ1HKKbXRrdN1p3phKpxRMb2VVopvBBz",
+        "tick_spacing": null,
+        "depth_usdc_at_freeze": "9577954.119428"
+      },
+      "price_scale": 11,
+      "price_at_freeze": "4354168219",
+      "depth_usdc_at_freeze": "1723964.309647",
+      "depth_sol_at_freeze": "16863.591033826"
+    },
+    {
+      "asset": "RAY",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "decimals": 6,
+      "quote": "USDC",
+      "venue": "raydium-amm-v4",
+      "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+      "pool": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+      "mint_a": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "mint_b": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "vault_a": "FdmKUE4UMiJYFK5ogCngHzShuVKrFXBamPWcewDr31th",
+      "vault_b": "Eqrhxd7bDUCH3MepKmdVkgwazXRzY6iHhEoBpY7yAohk",
+      "tick_spacing": null,
+      "sol_usdc": null,
+      "price_scale": 9,
+      "price_at_freeze": "1805808664",
+      "depth_usdc_at_freeze": "3244435.217338",
+      "depth_sol_at_freeze": null
+    },
+    {
+      "asset": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9,
+      "quote": "USDC",
+      "venue": "raydium-amm-v4",
+      "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+      "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "mint_a": "So11111111111111111111111111111111111111112",
+      "mint_b": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "vault_a": "DQyrAcCrDXQ7NeoqGgDCZwBvWDcYmFCjSb9JtteuvPpz",
+      "vault_b": "HLmqeL62xR1QoZ1HKKbXRrdN1p3phKpxRMb2VVopvBBz",
+      "tick_spacing": null,
+      "sol_usdc": null,
+      "price_scale": 7,
+      "price_at_freeze": "1022299643",
+      "depth_usdc_at_freeze": "9577954.119428",
+      "depth_sol_at_freeze": null
+    },
+    {
+      "asset": "WETH",
+      "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "decimals": 8,
+      "quote": "SOL",
+      "venue": "orca-whirlpool",
+      "program_id": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "pool": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "mint_a": "So11111111111111111111111111111111111111112",
+      "mint_b": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "vault_a": "AqKqiu9mWCPoWT1WqofQUrcyCm53VCY9tPc3PdaMDuTy",
+      "vault_b": "A99HYkvGeE5Btn5Mi2246oV4DSUAcG7CxFMuJ6vUARDy",
+      "tick_spacing": 8,
+      "sol_usdc": {
+        "venue": "raydium-amm-v4",
+        "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+        "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "vault_a": "DQyrAcCrDXQ7NeoqGgDCZwBvWDcYmFCjSb9JtteuvPpz",
+        "vault_b": "HLmqeL62xR1QoZ1HKKbXRrdN1p3phKpxRMb2VVopvBBz",
+        "tick_spacing": null,
+        "depth_usdc_at_freeze": "9577954.119428"
+      },
+      "price_scale": 6,
+      "price_at_freeze": "2355294446",
+      "depth_usdc_at_freeze": "2953835.359946",
+      "depth_sol_at_freeze": "28894.027105221"
+    },
+    {
+      "asset": "WIF",
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "decimals": 6,
+      "quote": "SOL",
+      "venue": "raydium-amm-v4",
+      "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+      "pool": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+      "mint_a": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "mint_b": "So11111111111111111111111111111111111111112",
+      "vault_a": "7UYZ4vX13mmGiopayLZAduo8aie77yZ3o8FMzTeAX8uJ",
+      "vault_b": "7e9ExBAvDvuJP3GE6eKL5aSMi4RfXv3LkQaiNZBPmffR",
+      "tick_spacing": null,
+      "sol_usdc": {
+        "venue": "raydium-amm-v4",
+        "program_id": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+        "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+        "mint_a": "So11111111111111111111111111111111111111112",
+        "mint_b": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "vault_a": "DQyrAcCrDXQ7NeoqGgDCZwBvWDcYmFCjSb9JtteuvPpz",
+        "vault_b": "HLmqeL62xR1QoZ1HKKbXRrdN1p3phKpxRMb2VVopvBBz",
+        "tick_spacing": null,
+        "depth_usdc_at_freeze": "9577954.119428"
+      },
+      "price_scale": 10,
+      "price_at_freeze": "1834898658",
+      "depth_usdc_at_freeze": "2724397.051504",
+      "depth_sol_at_freeze": "26649.691895144"
+    }
+  ],
+  "rejected": [
+    {
+      "asset": "BONK",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "reason": "its deepest pool (orca-whirlpool 5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9, BONK/SOL) is 939.456306894 SOL (96040.584731 USDC) deep, under the 1000000.000000 floor (SOL side 939.456306894 SOL, BONK side worth 2149.667849527 SOL at the pool's price)"
+    },
+    {
+      "asset": "FWOG",
+      "mint": "A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump",
+      "reason": "its deepest pool (raydium-amm-v4 AB1eu2L1Jr3nfEft85AuD2zGksUbam1Kr8MR3uM2sjwt, FWOG/SOL) is 7136.403237411 SOL (729554.248313 USDC) deep, under the 1000000.000000 floor (SOL side 7136.403237411 SOL, FWOG side worth 7136.403237411 SOL at the pool's price)"
+    },
+    {
+      "asset": "HNT",
+      "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "reason": "its deepest pool (raydium-amm-v4 91axdGmMoqQQg2MPUXKxT3bdqX4p2RMLXqZSQgXn2JpM, HNT/SOL) is 1677.725132861 SOL (171513.780466 USDC) deep, under the 1000000.000000 floor (SOL side 1677.725132861 SOL, HNT side worth 1677.725132861 SOL at the pool's price)"
+    },
+    {
+      "asset": "JLP",
+      "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+      "reason": "its deepest pool (orca-whirlpool 6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd, JLP/SOL) is 5133.521825927 SOL (524799.753086 USDC) deep, under the 1000000.000000 floor (SOL side 16713.477614185 SOL, JLP side worth 5133.521825927 SOL at the pool's price)"
+    },
+    {
+      "asset": "JTO",
+      "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "reason": "its deepest pool (orca-whirlpool 2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ, JTO/SOL) is 175.523725736 SOL (17943.784218 USDC) deep, under the 1000000.000000 floor (SOL side 175.523725736 SOL, JTO side worth 2435.226013769 SOL at the pool's price)"
+    },
+    {
+      "asset": "JUP",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "reason": "its deepest pool (orca-whirlpool C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz, JUP/SOL) is 2422.289486325 SOL (247630.567752 USDC) deep, under the 1000000.000000 floor (SOL side 2422.289486325 SOL, JUP side worth 3942.683896756 SOL at the pool's price)"
+    },
+    {
+      "asset": "MSOL",
+      "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+      "reason": "its deepest pool (raydium-clmm 8EzbUfvcRT1Q6RL462ekGkgqbxsPmwC5FMLQZhSPMjJ3, MSOL/SOL) is 2970.545604762 SOL (303678.771177 USDC) deep, under the 1000000.000000 floor (SOL side 2970.545604762 SOL, MSOL side worth 5031.718879908 SOL at the pool's price)"
+    },
+    {
+      "asset": "ORCA",
+      "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "reason": "its deepest pool (orca-whirlpool Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG, ORCA/SOL) is 1954.845046640 SOL (199843.739363 USDC) deep, under the 1000000.000000 floor (SOL side 1954.845046640 SOL, ORCA side worth 5383.515487834 SOL at the pool's price)"
+    },
+    {
+      "asset": "PYTH",
+      "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "reason": "its deepest pool (raydium-clmm 9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC, PYTH/SOL) is 1766.511708840 SOL (180590.428960 USDC) deep, under the 1000000.000000 floor (SOL side 2283.661505893 SOL, PYTH side worth 1766.511708840 SOL at the pool's price)"
+    },
+    {
+      "asset": "RENDER",
+      "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+      "reason": "its deepest pool (raydium-clmm FZ8MJvdTPbp8juhtFCCzb7LsKunhexgzShGQ59SUJkNL, RENDER/SOL) is 790.981406119 SOL (80862.000923 USDC) deep, under the 1000000.000000 floor (SOL side 790.981406119 SOL, RENDER side worth 2738.581481083 SOL at the pool's price)"
+    },
+    {
+      "asset": "TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "reason": "its deepest pool (raydium-clmm CRoTdDUM3NJGbuvB7Vr9rhmRxnSswMjnTLC1ANjhwsdq, TRUMP/USDC) is 429001.277909 USDC deep, under the 1000000.000000 floor (USDC side 429001.277909 USDC, TRUMP side worth 430280.439945 USDC at the pool's price)"
+    },
+    {
+      "asset": "W",
+      "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+      "reason": "its deepest pool (orca-whirlpool 98fb6cDaAdHoYqfT1kvJosUgyEaWB6JbNEn16YSYCLxB, W/USDC) is 52417.228101 USDC deep, under the 1000000.000000 floor (USDC side 52417.228101 USDC, W side worth 71808.545528 USDC at the pool's price)"
+    },
+    {
+      "asset": "WBTC",
+      "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "reason": "its deepest pool (orca-whirlpool B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA, WBTC/SOL) is 3715.617977937 SOL (379847.493300 USDC) deep, under the 1000000.000000 floor (SOL side 15389.102655393 SOL, WBTC side worth 3715.617977937 SOL at the pool's price)"
+    }
+  ]
+}

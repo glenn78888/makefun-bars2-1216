@@ -1,0 +1,19 @@
+{
+  "schema": "agent-fun/bars-cut/v1",
+  "id": "solana-bars-1h-01-dev",
+  "recording": {
+    "start_ms": 1793232000000,
+    "end_ms": 1793836800000,
+    "sample_every_ms": 10000,
+    "record_sha256": "a362c0c2f1baeb8fb1fcde3c6c2d610498dd0a6881e885095d5b39847e537cb2",
+    "pools_sha256": "a249d1a276313c3bc71fe407efe9bbf4ad7e6e52ef48bad640fcde92161eda62",
+    "covered_until_ms": 1793828000000
+  },
+  "window": {
+    "start_ms": 1793232000000,
+    "end_ms": 1793721600000,
+    "bars": 136
+  },
+  "calendar": null,
+  "dataset_sha256": "aa04a49f6fb252cf01dd489fc0230a7702996e008dfed25fadb1d98d023203b6"
+}
